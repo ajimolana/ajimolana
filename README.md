@@ -42,10 +42,3 @@ Based in Jakarta, Indonesia, I work across forecasting, analytics and automation
 | Project | Description | Built with |
 |---|---|---|
 | **[Data Science for World Cup 2026](https://behindworldcup.vercel.app/)** | The World Cup through a data science lens | Python, Next.js |
-
-## Activity
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ajimolana&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=1f2328" /><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ajimolana&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=ffffff" /><img height="165" src="https://github-readme-stats.vercel.app/api?username=ajimolana&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=ffffff" /></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ajimolana&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=59636e" /><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ajimolana&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajimolana&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e" /></picture>
-</p>
