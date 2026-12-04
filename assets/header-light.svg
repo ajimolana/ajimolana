@@ -47,14 +47,11 @@
       .drawfc { stroke-dasharray: 1; animation: draw 1.0s linear 2.3s both; }
       @keyframes show { from { opacity: 0; } to { opacity: 1; } }
       @keyframes pop { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: scale(1); } }
-      .pulse { transform-box: fill-box; transform-origin: center; opacity: 0;
-                animation: pulse 3.5s ease-out 3.3s infinite backwards; }
       .flow { animation: flow 1.4s linear 3.3s infinite; }
       @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -13; } }
       .breathe { animation: breathe 3.5s ease-in-out 3.3s infinite backwards; }
       @keyframes breathe { 0%, 100% { opacity: .5; } 40% { opacity: 1; } }
       @media (prefers-reduced-motion: reduce) { .flow, .breathe { animation: none; } }
-      @keyframes pulse { 0% { opacity: 0; transform: scale(1); } 15% { opacity: .65; transform: scale(1.5); } 100% { opacity: 0; transform: scale(3.4); } }
       .p1{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 0.52s both}.p2{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 0.74s both}.p3{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 0.97s both}.p4{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 1.19s both}.p5{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 1.41s both}.p6{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 1.63s both}.p7{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 1.86s both}.p8{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 2.08s both}.p9{transform-box:fill-box;transform-origin:center;animation:pop .25s ease-out 2.30s both}
     </style>
   </defs>
@@ -73,9 +70,12 @@
       <circle r="8" fill="#0969DA" fill-opacity="0.45" filter="url(#dotGlow)"/>
       <circle r="2.6" fill="#0969DA"/>
       <animateMotion path="M900 269 C970 258.5 1100 247 1200 239" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.5 0 0.8 1" dur="3.5s" begin="3.3s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.75;1" dur="3.5s" begin="3.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.75;1" dur="3.5s" begin="3.3s" repeatCount="indefinite"/>
     </g>
-    <circle class="pulse" cx="900" cy="269" r="5.5" fill="none" stroke="#0969DA" stroke-width="2"/>
+    <circle cx="900" cy="269" r="5.5" fill="none" stroke="#0969DA" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="5.5;8;21;21" keyTimes="0;0.04;0.3;1" keySplines="0.3 0 0.6 1;0.2 0.6 0.4 1;0 0 1 1" calcMode="spline" dur="3.5s" begin="3.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0;0" keyTimes="0;0.04;0.3;1" dur="3.5s" begin="3.3s" repeatCount="indefinite"/>
+    </circle>
     <circle class="p1" cx="100" cy="310" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p2" cx="200" cy="315" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p3" cx="300" cy="299" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p4" cx="400" cy="304" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p5" cx="500" cy="289" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p6" cx="600" cy="295" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p7" cx="700" cy="278" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p8" cx="800" cy="284" r="4.5" fill="#FFFFFF" stroke="#57606A" stroke-width="2.5"/><circle class="p9" cx="900" cy="269" r="5.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2.5"/>
     <rect width="1200" height="340" fill="url(#vignette)"/>
   </g>

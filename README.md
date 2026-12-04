@@ -12,7 +12,7 @@
 
 ## About
 
-Actuarial Science graduate from Hasanuddin University, based in Jakarta. I work across forecasting, analytics and automation for finance and insurance.
+Based in Jakarta, Indonesia, I work across forecasting, analytics and automation for finance and insurance.
 
 ## Experience
 
@@ -20,7 +20,6 @@ Actuarial Science graduate from Hasanuddin University, based in Jakarta. I work 
 |---|---|---|
 | Reinsurance Data Analyst Intern | PT Asuransi Kredit Indonesia (Askrindo) | 2026 |
 | Economic & Finance Data Analyst Intern | Bank Indonesia, South Sulawesi | 2025 |
-| S.Aktr., Actuarial Science | Hasanuddin University | 2021 – 2026 |
 
 ## Stack
 
@@ -43,16 +42,6 @@ Actuarial Science graduate from Hasanuddin University, based in Jakarta. I work 
 | Project | Description | Built with |
 |---|---|---|
 | **[Data Science for World Cup 2026](https://behindworldcup.vercel.app/)** | The World Cup through a data science lens | Python, Next.js |
-| **Intelligent Coffee Shop Automation** | AI-generated business insights for coffee shops | Next.js, n8n |
-| **[Food Security Forecasting System](https://foodsecurityforecasting.streamlit.app/)** | Food security forecasting for the Sulampua region | Streamlit |
-| **[Pension Fund Actuarial Simulator](https://danapensiun.streamlit.app/)** | Pension fund premium cost calculator | Streamlit |
-
-## Recognition
-
-- **Top 10 Paper**, Aksinomi Sulampua, Bank Indonesia South Sulawesi (2025)
-- **Outstanding Student**, Faculty of Mathematics & Natural Sciences, Unhas (2024)
-- **1st Place Scientific Paper**, Milky Way Competition, UNEJ (2022)
-- **Certified Data Analyst**, BNSP (2025)
 
 ## Activity
 
