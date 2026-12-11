@@ -41,4 +41,8 @@ Based in Jakarta, Indonesia, I work across forecasting, analytics and automation
 
 | Project | Description | Built with |
 |---|---|---|
+| **[Pensiunin](https://pensiunin.vercel.app/)** | Find out if your pension will be enough | React, TypeScript |
+| **[YuhuuFinance](https://yuhuufinance.vercel.app/)** | Search and download historical stock market data | React, FastAPI |
+| **[ohpane](https://github.com/ajimolana/ohpane)** | Mirror and control your iPhone from Windows | Rust |
+| **[Antedate](https://github.com/ajimolana/antedate)** | Fix photo and video dates to match when they were taken | C# |
 | **[Data Science for World Cup 2026](https://behindworldcup.vercel.app/)** | The World Cup through a data science lens | Python, Next.js |
